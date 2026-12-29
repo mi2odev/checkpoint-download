@@ -69,8 +69,12 @@ Encaissez, vendez et gérez la salle depuis un téléphone Android, sur le même
 et la liaison est chiffrée.
 
 <!-- apk -->
-> [!NOTE]
-> L'application Android sera ajoutée ici très bientôt. La version Windows ci-dessus est déjà prête à s'y connecter.
+**[Télécharger l'application Android](https://github.com/mi2odev/checkpoint-download/releases/latest/download/CheckpointMobile.apk)** (environ 2 Mo, Android 8 ou plus récent)
+
+1. Installez d'abord Checkpoint 1.2.0 ou plus récent sur le PC.
+2. Ouvrez le lien ci-dessus sur le téléphone, puis ouvrez **CheckpointMobile.apk**. Si Android le demande, autorisez l'installation depuis votre navigateur.
+3. Sur le PC : **Paramètres › Téléphone**, choisissez l'utilisateur, puis **Connecter un téléphone**.
+4. Dans l'application, scannez le code QR affiché sur le PC.
 <!-- /apk -->
 
 ## Installer

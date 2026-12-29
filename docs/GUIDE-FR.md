@@ -42,7 +42,7 @@ Clic droit sur une carte : pause/reprise, produit, facturer, réserver, maintena
 
 Encaissez, vendez et gérez la salle depuis un téléphone Android, sur le même Wi-Fi que le PC (sans internet).
 
-1. Installez l'application **Checkpoint** (fichier APK) sur le téléphone.
+1. Installez l'application **Checkpoint** sur le téléphone : [télécharger CheckpointMobile.apk](https://github.com/mi2odev/checkpoint-download/releases/latest/download/CheckpointMobile.apk).
 2. Sur le PC : **Paramètres › Téléphone**. Si un message dit que Windows bloque peut-être les téléphones, cliquez sur
    **Autoriser** (une seule fois).
 3. Choisissez l'utilisateur du téléphone : ses ventes sont enregistrées à ce nom, avec les mêmes droits.
